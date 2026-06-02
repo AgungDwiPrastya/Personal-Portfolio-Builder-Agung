@@ -188,6 +188,8 @@ export default function Home() {
                 <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>CorelDRAW</li>
                 <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>Layout Design</li>
                 <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>Color Consulting</li>
+                <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>Canva</li>
+                <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>Photoshop (Basic)</li>
               </ul>
             </motion.div>
 
