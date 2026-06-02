@@ -1,0 +1,108 @@
+Create a modern and professional personal portfolio website for me using HTML, CSS, and JavaScript.
+
+My name is Agung Dwi Prastyo, an Informatics Engineering graduate with experience in Layout Design and Product Consulting.
+
+The website should have a clean, modern, and professional design that immediately helps visitors understand who I am, what I do, and my professional background.
+
+Use a dark theme with deep blue accents, smooth animations, and a responsive layout.
+
+Navigation Menu:
+
+* Home
+* About
+* Experience
+* Skills
+* Certifications
+* Contact
+
+Hero Section:
+
+* Large heading with my name: "Agung Dwi Prastyo"
+* Tagline: "Web Developer & Graphic Designer"
+* Subtitle: "Informatics Engineering graduate with a strong foundation in technology, design, and problem-solving."
+* Buttons:
+
+  * View Experience
+  * Contact Me
+* Place my profile photo on the right side
+
+About Section:
+Include the following story:
+
+"My professional journey began in the garment industry, where precision, layout structure, and attention to detail became my foundation. Later, I pursued Informatics Engineering to explore how technology and creativity can work together to create meaningful digital solutions. Today, I combine analytical thinking and creative problem-solving to deliver functional and visually engaging results."
+
+Skills Section:
+Create 3 simple categories:
+
+Development:
+
+* HTML
+* CSS
+* JavaScript
+* Python (PCAP Certified)
+* Cisco Networking
+
+Creative Design:
+
+* CorelDRAW
+* Layout Design
+* Master Pattern Design
+* Color Consulting
+
+Soft Skills:
+
+* Analytical Thinking
+* Time Management
+* Team Collaboration
+* Communication
+* Problem Solving
+
+Experience Section:
+
+PT Nipsea Paint (2021–Present)
+
+* Started as a machine intern
+* Developed into a color consultant
+* Helped customers choose suitable color solutions
+
+PT Regarsport (2020–2022)
+
+* Worked on production pattern layouts
+* Maintained design accuracy and consistency
+* Supported garment production workflows
+
+Certifications:
+
+* BNSP Program Analyst
+* Cisco Network Security
+* Python Institute PCAP
+
+Contact Section:
+
+WhatsApp:
+https://wa.link/urtz3v
+
+LinkedIn:
+https://www.linkedin.com/in/agung-dwi-prastya-427478270
+
+GitHub:
+https://github.com/AgungDwiPrastya
+
+Email:
+[Agungdwiprastya877@gmail.com](mailto:Agungdwiprastya877@gmail.com)
+
+Requirements:
+
+* All contact links must be clickable
+* Fully responsive
+* Clean and professional design
+* Smooth scrolling
+* Simple animations
+* Easy to deploy on Vercel
+* Use separate files:
+
+  * index.html
+  * style.css
+  * script.js
+
+The final result should look like a professional portfolio website suitable for job applications and personal branding.
