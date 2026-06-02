@@ -187,7 +187,6 @@ export default function Home() {
               <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>CorelDRAW</li>
                 <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>Layout Design</li>
-                <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>Master Pattern Design</li>
                 <li className="flex items-center gap-3"><div className="w-1.5 h-1.5 rounded-full bg-primary/60"></div>Color Consulting</li>
               </ul>
             </motion.div>
